@@ -1,6 +1,6 @@
 # Welcome to the A_fraud_experiment wiki!
 
-## Initial approach : 
+## Initial approach : fraud_dt.py
 
 * Dataset Analysis show binary, continuous and categorical data.
 
