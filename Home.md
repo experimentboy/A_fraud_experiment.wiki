@@ -3,6 +3,9 @@
 ## Initial approach : 
 
 * Dataset Analysis show binary, continuous and categorical data.
+
+
+
 * Binary data are used asis.
 * Continuous data are normalized.
 * Categorycal data are simplified (transformed in binary).
