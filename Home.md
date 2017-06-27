@@ -2,7 +2,7 @@
 
 ## Initial approach : fraud_dt.py
 
-* Dataset Analysis show binary, continuous and categorical data.
+* [Dataset](https://docs.google.com/spreadsheets/d/1TufF3QBHK8RsC06V0arvF3PwN3gfz5kg5eV6BjRxEjc/edit#gid=581816440) Analysis show binary, continuous and categorical data.
 
 ![](https://github.com/experimentboy/A_fraud_experiment/blob/master/dataset.png)
 
