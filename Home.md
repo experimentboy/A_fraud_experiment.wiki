@@ -1,6 +1,6 @@
-Welcome to the A_fraud_experiment wiki!
+# Welcome to the A_fraud_experiment wiki!
 
-**Initial approach : **
+## **Initial approach : **
 
 * Dataset Analysis show binary, continuous and categorical data.
 * Binary data are used asis.
@@ -8,14 +8,16 @@ Welcome to the A_fraud_experiment wiki!
 * Categorycal data are simplified (transformed in binary).
 * Train a Decision Tree model (limited to 3 level) to identify the most important features.
 
-**Results : **
+### **Results : **
 
 * Accuracy of Decision Tree classifier on training set: 0.91
 * Accuracy of Decision Tree classifier on test set: 0.90
 * Accuracy of Decision Tree classifier on validation set: 1.00
 * auc on validation set 0.9028665063372497
+
 ![](https://github.com/experimentboy/A_fraud_experiment/blob/master/Fraud_dt_ROC.png)
-Top feature per importance : 
+
+### **Top feature per importance : **
 1. 'Damaged Item'
 1. 'Item Not Avaiable' 
 1. 'Product Care Plan'
