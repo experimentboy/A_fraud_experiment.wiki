@@ -1,23 +1,30 @@
 Welcome to the A_fraud_experiment wiki!
 
-**Initial approach**
+**Initial approach : **
 
-Dataset Analysis show binary, continuous and categorical data.
+* Dataset Analysis show binary, continuous and categorical data.
+* Binary data are used asis.
+* Continuous data are normalized.
+* Categorycal data are simplified (transformed in binary).
+* Train a Decision Tree model (limited to 3 level) to identify the most important features.
 
-Binary data are used asis.
+**Results : **
 
-Continuous data are normalized.
-Categorycal data are simplified (transformed in binary).
-Train a Decision Tree model (limited to 3 level) to identify the most important features.
+* Accuracy of Decision Tree classifier on training set: 0.91
 
-**Results:**
-Accuracy of Decision Tree classifier on training set: 0.91
-Accuracy of Decision Tree classifier on test set: 0.90
-Accuracy of Decision Tree classifier on validation set: 1.00
-auc on validation set 0.9028665063372497
-Top feature per importance : ['Damaged Item', 'Item Not Avaiable', 'Product Care Plan', 'Item Not In Stock', 'Height (cms)']
+* Accuracy of Decision Tree classifier on test set: 0.90
 
-￼
+* Accuracy of Decision Tree classifier on validation set: 1.00
+
+* auc on validation set 0.9028665063372497
+
+Top feature per importance : 
+1. 'Damaged Item'
+1. 'Item Not Avaiable' 
+1. 'Product Care Plan'
+1. 'Item Not In Stock'
+1. 'Height (cms)'
+
 
 
 
