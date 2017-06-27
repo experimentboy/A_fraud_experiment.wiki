@@ -4,7 +4,7 @@
 
 * Dataset Analysis show binary, continuous and categorical data.
 
-
+![](https://github.com/experimentboy/A_fraud_experiment/blob/master/dataset.png)
 
 * Binary data are used asis.
 * Continuous data are normalized.
