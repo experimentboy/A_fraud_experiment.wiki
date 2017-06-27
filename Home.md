@@ -11,11 +11,8 @@ Welcome to the A_fraud_experiment wiki!
 **Results : **
 
 * Accuracy of Decision Tree classifier on training set: 0.91
-
 * Accuracy of Decision Tree classifier on test set: 0.90
-
 * Accuracy of Decision Tree classifier on validation set: 1.00
-
 * auc on validation set 0.9028665063372497
 
 Top feature per importance : 
