@@ -14,7 +14,7 @@ Welcome to the A_fraud_experiment wiki!
 * Accuracy of Decision Tree classifier on test set: 0.90
 * Accuracy of Decision Tree classifier on validation set: 1.00
 * auc on validation set 0.9028665063372497
-
+![](https://github.com/experimentboy/A_fraud_experiment/blob/master/Fraud_dt_ROC.png)
 Top feature per importance : 
 1. 'Damaged Item'
 1. 'Item Not Avaiable' 
