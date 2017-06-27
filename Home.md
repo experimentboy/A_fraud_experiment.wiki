@@ -8,7 +8,7 @@
 
 * Binary data are used asis.
 * Continuous data are normalized.
-* Categorycal data are simplified (transformed in binary).
+* Categorical data are simplified (transformed in binary).
 * Train a Decision Tree model (limited to 3 level) to identify the most important features.
 
 ### Initial Results : 
