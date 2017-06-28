@@ -15,7 +15,6 @@
 
 * Accuracy of Decision Tree classifier on training set: 0.91
 * Accuracy of Decision Tree classifier on test set: 0.90
-* Accuracy of Decision Tree classifier on validation set: 1.00
 * AUC on validation set: 0.9028665063372497
 
 ![](https://github.com/experimentboy/A_fraud_experiment/blob/master/Fraud_dt_ROC.png)
